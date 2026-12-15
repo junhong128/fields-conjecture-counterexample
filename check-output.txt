@@ -1,0 +1,9 @@
+Passed C2, S3 and incomplete-support controls.
+Group order 1500    conjugacy classes 32
+degree   count   contribution to table sum
+     1       4          48
+     2       2          18
+     5      16           0
+    10       8           0
+    12       2         118
+Table sum 184    degree sum 192

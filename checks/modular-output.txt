@@ -1,0 +1,18 @@
+  |G|=1500  classes=32  exponent=60  prime p=3001
+  checks passed: common eigenvectors of all class matrices, row orthogonality, sum of squared degrees
+  Table sum 184    degree sum 192
+  |G|=1500  classes=32  exponent=60  prime p=3061
+  checks passed: common eigenvectors of all class matrices, row orthogonality, sum of squared degrees
+  Table sum 184    degree sum 192
+  |G|=1500  classes=32  exponent=60  prime p=3121
+  checks passed: common eigenvectors of all class matrices, row orthogonality, sum of squared degrees
+  Table sum 184    degree sum 192
+degree   row sum   count
+     1         2       2
+     1        12       1
+     1        32       1
+     2         4       1
+     2        14       1
+     5         0      16
+    10         0       8
+    12        59       2

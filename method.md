@@ -47,6 +47,8 @@ The three runs agree on all pairs of degrees and row sums with their multiplicit
 
 ## 3. Original GAP calculation
 
-The [GAP program](checks/verify_1500_matrix.g) constructs the matrices over the field with five elements, converts to a permutation representation, and computes the irreducible characters with `IrrDixonSchneider`. The [archived output](checks/verify_1500_matrix.out) comes from the initial search. It reports group order 1,500, center order five, 32 classes, degree sum 192 and table sum 184.
+The [GAP program](checks/verify_1500_matrix.g) constructs the matrices over the field with five elements, converts to a permutation representation, and computes the irreducible characters with `IrrDixonSchneider`. The [archived output](checks/verify_1500_matrix.out) comes from my initial matrix verification run. It reports group order 1,500, center order five, 32 classes, degree sum 192 and table sum 184.
+
+The GAP script uses $P$ and $H$ for the Heisenberg group and its complement, respectively. These correspond to $H$ and $K$ in the [mathematical derivation](derivation.md).
 
 To reproduce that calculation with GAP and the requisite group routines installed, run `gap -q < checks/verify_1500_matrix.g`. Compare the generated matrices and aggregate totals. The order of classes and formatting may vary. The recorded GAP output was retained from the original calculation.

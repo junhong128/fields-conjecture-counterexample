@@ -1,5 +1,9 @@
 Generators of a subgroup of GL(4,5), given in rows modulo five.
+Target statement: Conjecture 1.1, page 2 of
 https://arxiv.org/pdf/2406.06036v1#page=2
+
+The four matrices below arise from this computational search
+and do not appear in the cited paper.
 
 u = [[1, 0, 1, 0], [0, 1, 0, 1], [0, 0, 1, 0], [0, 0, 0, 1]]
 v = [[1, 4, 0, 0], [0, 1, 0, 0], [0, 0, 1, 1], [0, 0, 0, 1]]
